@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56924fa961045964da84d85e721ba25e, type: 3}
+  m_Name: Tank
+  m_EditorClassIdentifier: Hallow.Runtime::Hallow.Enemies.ZombieDefinition
+  kind: 1
+  displayName: Politsiyachi (tank)
+  prefab: {fileID: 4077877861798128461, guid: 7406d1b0b02ead14d887292fde186df5, type: 3}
+  maxHp: 400
+  moveSpeed: 2
+  attackDamage: 25
+  attackRange: 2
+  attackCooldown: 1.4
+  aggroRadius: 8
+  structureRadius: 6
+  reward: 12
+  ranged: 0
+  preferredRange: 18
+  projectileSpeed: 16
+  projectileSplash: 1.2
+  slamRadius: 3.5
+  slamDamage: 35
+  slamCooldown: 6
+  walkGroundSpeed: 1.11328
+  attackClipSeconds: 1
+  attackHitTime: 0.45
+  specialClipSeconds: 1
+  specialEventTime: 0.5
+  deathClipSeconds: 1.6
+  modelScale: 1.12

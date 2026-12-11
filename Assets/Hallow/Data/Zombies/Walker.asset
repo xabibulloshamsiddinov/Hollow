@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56924fa961045964da84d85e721ba25e, type: 3}
+  m_Name: Walker
+  m_EditorClassIdentifier: Hallow.Runtime::Hallow.Enemies.ZombieDefinition
+  kind: 0
+  displayName: Oddiy zombi
+  prefab: {fileID: 955507478858560651, guid: 1d3f6d1c5fe3b7240a600dc2213fb3ef, type: 3}
+  maxHp: 100
+  moveSpeed: 2.6
+  attackDamage: 10
+  attackRange: 1.7
+  attackCooldown: 1
+  aggroRadius: 8
+  structureRadius: 6
+  reward: 4
+  ranged: 0
+  preferredRange: 18
+  projectileSpeed: 16
+  projectileSplash: 1.2
+  slamRadius: 3.5
+  slamDamage: 35
+  slamCooldown: 6
+  walkGroundSpeed: 1.034
+  attackClipSeconds: 1
+  attackHitTime: 0.45
+  specialClipSeconds: 1
+  specialEventTime: 0.5
+  deathClipSeconds: 1.6
+  modelScale: 1

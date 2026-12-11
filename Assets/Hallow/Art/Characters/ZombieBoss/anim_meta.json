@@ -1,0 +1,54 @@
+{
+  "clips": {
+    "Idle": {
+      "seconds": 2.4,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Walk": {
+      "seconds": 1.3,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.753
+    },
+    "Attack": {
+      "seconds": 1.0,
+      "loop": false,
+      "events": {
+        "hit": 0.45
+      },
+      "groundSpeed": 0.0
+    },
+    "Hit": {
+      "seconds": 0.4,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Death": {
+      "seconds": 1.6,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Slam": {
+      "seconds": 1.6,
+      "loop": false,
+      "events": {
+        "hit": 0.55
+      },
+      "groundSpeed": 0.0
+    },
+    "Roar": {
+      "seconds": 1.5,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    }
+  },
+  "character": "ZombieBoss",
+  "source": "zombie/elvis_zombie_rumors.glb",
+  "height": 1.87,
+  "legLength": 0.839
+}

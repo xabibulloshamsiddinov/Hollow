@@ -1,0 +1,172 @@
+/* Hallow UI: dark glass panels, warm accent (university brick + toxic green for zombies) */
+
+.root {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    color: rgb(236, 236, 230);
+    font-size: 16px;
+}
+
+.panel {
+    background-color: rgba(12, 14, 18, 0.78);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.10);
+    padding: 14px 18px;
+}
+
+.big-title {
+    font-size: 64px;
+    -unity-font-style: bold;
+    color: rgb(236, 92, 64);
+    -unity-text-align: middle-center;
+    letter-spacing: 8px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: rgb(200, 210, 190);
+    -unity-text-align: middle-center;
+    margin-bottom: 24px;
+}
+
+.title {
+    font-size: 24px;
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    color: rgb(250, 230, 200);
+}
+
+.label { font-size: 16px; }
+.small { font-size: 13px; color: rgb(170, 175, 170); }
+.warn { color: rgb(255, 170, 90); }
+.good { color: rgb(150, 230, 120); }
+
+.btn {
+    background-color: rgba(60, 66, 76, 0.95);
+    color: rgb(240, 240, 235);
+    border-width: 0;
+    border-radius: 6px;
+    font-size: 18px;
+    height: 44px;
+    margin: 5px 0;
+    padding: 0 16px;
+    -unity-font-style: bold;
+}
+.btn:hover { background-color: rgb(196, 72, 52); }
+.btn:active { background-color: rgb(150, 50, 36); }
+.btn--primary { background-color: rgb(176, 60, 42); }
+.btn--primary:hover { background-color: rgb(214, 84, 60); }
+
+.field { margin: 5px 0; }
+.field > Label { min-width: 190px; color: rgb(220, 220, 215); }
+
+.bar {
+    height: 14px;
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.bar-fill { height: 100%; background-color: rgb(196, 72, 52); }
+.bar-fill--hp { background-color: rgb(110, 200, 90); }
+.bar-fill--building { background-color: rgb(225, 160, 60); }
+
+.crosshair {
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 6px; height: 6px;
+    margin-left: -3px; margin-top: -3px;
+    border-radius: 3px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+.hitmarker {
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 22px; height: 22px;
+    margin-left: -11px; margin-top: -11px;
+    border-width: 2px;
+    border-radius: 11px;
+    border-color: rgb(255, 80, 60);
+    opacity: 0;
+}
+
+.toast {
+    background-color: rgba(12, 14, 18, 0.80);
+    border-radius: 6px;
+    padding: 6px 14px;
+    margin-top: 6px;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+    align-self: center;
+}
+
+.slot {
+    width: 150px;
+    margin: 0 6px;
+    padding: 8px;
+    background-color: rgba(12, 14, 18, 0.78);
+    border-radius: 8px;
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.08);
+    -unity-text-align: middle-center;
+}
+.slot--selected { border-color: rgb(236, 92, 64); }
+.slot--poor { opacity: 0.45; }
+
+.overlay {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    align-items: center;
+    justify-content: center;
+}
+
+.hint {
+    font-size: 15px;
+    color: rgb(210, 215, 205);
+    background-color: rgba(12, 14, 18, 0.6);
+    border-radius: 6px;
+    padding: 4px 12px;
+    align-self: center;
+}
+
+/* ---- main menu: the poster is the look; panels opened from it match its teal / orange buttons ---- */
+
+.menu-overlay { background-color: rgba(0, 0, 0, 0.12); }
+
+.menu-message {
+    -unity-text-align: middle-center;
+    font-size: 17px;
+    -unity-font-style: bold;
+    color: rgb(255, 176, 96);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.menu-root .panel {
+    background-color: rgba(7, 18, 26, 0.92);
+    border-width: 2px;
+    border-color: rgb(64, 150, 165);
+    border-radius: 6px;
+    padding: 16px 22px;
+}
+
+.menu-root .title {
+    color: rgb(160, 230, 238);
+    letter-spacing: 2px;
+}
+
+.menu-root .btn {
+    background-color: rgba(12, 48, 58, 0.96);
+    border-width: 2px;
+    border-color: rgb(78, 170, 185);
+    border-radius: 4px;
+    color: rgb(196, 242, 247);
+}
+.menu-root .btn:hover { background-color: rgb(22, 82, 96); border-color: rgb(150, 235, 245); }
+.menu-root .btn:active { background-color: rgb(8, 34, 42); }
+.menu-root .btn--primary {
+    background-color: rgba(118, 56, 14, 0.96);
+    border-color: rgb(245, 150, 50);
+    color: rgb(255, 228, 190);
+}
+.menu-root .btn--primary:hover { background-color: rgb(168, 84, 22); border-color: rgb(255, 190, 110); }

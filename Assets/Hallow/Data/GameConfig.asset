@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fac124b6b06940b4a9b156065f5d7fe9, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Hallow.Runtime::Hallow.Core.GameConfig
+  buildingMaxHp: 2000
+  playerMaxHp: 100
+  respawnSeconds: 10
+  startCoins: 500
+  firstBuildPhase: 30
+  buildPhase: 20
+  maxAliveZombies: 90
+  waves:
+  - {fileID: 11400000, guid: d7199bbdd92b8a745ac5e9690973f776, type: 2}
+  - {fileID: 11400000, guid: 5352e846f340ee34f86ef2a473b43ba7, type: 2}
+  - {fileID: 11400000, guid: 0616c303cf0c1fc40bfa5f06e27b5902, type: 2}
+  - {fileID: 11400000, guid: 21de02e05c3ed544eb91215159efd108, type: 2}
+  - {fileID: 11400000, guid: fc11f169a3e056d46bf11e367f03f43f, type: 2}
+  - {fileID: 11400000, guid: d8f1397c3b0d27b4e966c526429876f1, type: 2}
+  - {fileID: 11400000, guid: ae7ecdd9e0a005441b739c7fb7fa75f0, type: 2}
+  - {fileID: 11400000, guid: d9c2923e014d8a44a9148a0d55ec7f2a, type: 2}
+  - {fileID: 11400000, guid: 5b6816eb219bbf04d800e542f2d6120c, type: 2}
+  - {fileID: 11400000, guid: 22eebcfdb9993804bb3cc62aa586fd8a, type: 2}
+  zombies:
+  - {fileID: 11400000, guid: d2eb8ef634941d14daafea4c7f9ca1f3, type: 2}
+  - {fileID: 11400000, guid: 18dad44c4df43d04ea5d80da5394d202, type: 2}
+  - {fileID: 11400000, guid: 8843f9ee21ed5a64daa7a4599a6510a5, type: 2}
+  - {fileID: 11400000, guid: a791c93cdfc451d4f8b0e017a42eee61, type: 2}
+  buildables:
+  - {fileID: 11400000, guid: 2a54ea2f91b9fba449badf920f2a5c6c, type: 2}
+  - {fileID: 11400000, guid: e5054e28cd2d2074f91eb49ccaffbae7, type: 2}
+  - {fileID: 11400000, guid: bf96d73a5c7bbc94ab9fb8460136f826, type: 2}

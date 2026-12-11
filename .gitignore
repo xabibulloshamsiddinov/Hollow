@@ -1,0 +1,42 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+crashlytics-buildid.txt
+sysinfo.txt
+*.apk
+*.aab
+*.idsig
+# Blender backups
+*.blend1
+*.blend2
+# Multiplayer Play Mode clones
+/Library/VP/
+# Python cache
+__pycache__/
+*.pyc
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

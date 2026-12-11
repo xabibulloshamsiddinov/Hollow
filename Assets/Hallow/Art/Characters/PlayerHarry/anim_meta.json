@@ -1,0 +1,50 @@
+{
+  "clips": {
+    "Idle": {
+      "seconds": 2.5,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "RunForward": {
+      "seconds": 0.66,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 3.222
+    },
+    "RunBackward": {
+      "seconds": 0.75,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.955
+    },
+    "StrafeLeft": {
+      "seconds": 0.7,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.796
+    },
+    "StrafeRight": {
+      "seconds": 0.7,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.796
+    },
+    "Build": {
+      "seconds": 1.0,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Death": {
+      "seconds": 1.6,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    }
+  },
+  "character": "PlayerHarry",
+  "source": "player/ready_player_me_harry_potter.glb",
+  "height": 1.788,
+  "legLength": 0.902
+}

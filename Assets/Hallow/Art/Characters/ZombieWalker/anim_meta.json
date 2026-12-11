@@ -1,0 +1,40 @@
+{
+  "clips": {
+    "Idle": {
+      "seconds": 2.4,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Walk": {
+      "seconds": 1.05,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.034
+    },
+    "Attack": {
+      "seconds": 1.0,
+      "loop": false,
+      "events": {
+        "hit": 0.45
+      },
+      "groundSpeed": 0.0
+    },
+    "Hit": {
+      "seconds": 0.4,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Death": {
+      "seconds": 1.6,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    }
+  },
+  "character": "ZombieWalker",
+  "source": "zombie/toxic_zombie_4_idle_animated.glb",
+  "height": 1.762,
+  "legLength": 0.864
+}

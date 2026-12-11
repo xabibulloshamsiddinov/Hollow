@@ -1,0 +1,270 @@
+{
+ "weapons": [
+  {
+   "name": "Rifle",
+   "fbx": "Assets/Hallow/Art/Weapons/Rifle/Rifle.fbx",
+   "length": 1.15,
+   "muzzle": 0.805,
+   "bore": 0.11,
+   "bottom": -0.0484,
+   "top": 0.2213,
+   "materials": [
+    {
+     "name": "Rifle_glass",
+     "kind": "lit",
+     "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "albedo": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_Image_0.jpg",
+     "normal": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_Image_2.png",
+     "metallicMap": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_glass_MetalSmooth.png",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 1.0,
+     "metallic": 1.0
+    },
+    {
+     "name": "Rifle_rifle_00_base",
+     "kind": "lit",
+     "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "albedo": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_Image_0.jpg",
+     "normal": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_Image_4.jpg",
+     "metallicMap": "Assets/Hallow/Art/Weapons/Rifle/Textures/Rifle_rifle_00_base_MetalSmooth.png",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 1.0,
+     "metallic": 1.0
+    }
+   ]
+  },
+  {
+   "name": "M16",
+   "fbx": "Assets/Hallow/Art/Weapons/M16/M16.fbx",
+   "length": 1.0,
+   "muzzle": 0.7,
+   "bore": 0.11,
+   "bottom": -0.0498,
+   "top": 0.2038,
+   "materials": [
+    {
+     "name": "M16_M16A3",
+     "kind": "lit",
+     "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "albedo": "Assets/Hallow/Art/Weapons/M16/Textures/M16_Image_0.png",
+     "normal": "Assets/Hallow/Art/Weapons/M16/Textures/M16_Image_2.png",
+     "metallicMap": "Assets/Hallow/Art/Weapons/M16/Textures/M16_M16A3_MetalSmooth.png",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 1.0,
+     "metallic": 1.0
+    }
+   ]
+  },
+  {
+   "name": "AK47",
+   "fbx": "Assets/Hallow/Art/Weapons/AK47/AK47.fbx",
+   "length": 0.88,
+   "muzzle": 0.616,
+   "bore": 0.11,
+   "bottom": -0.1107,
+   "top": 0.1444,
+   "materials": [
+    {
+     "name": "AK47_mat0_c_jpg",
+     "kind": "lit",
+     "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "albedo": "Assets/Hallow/Art/Weapons/AK47/Textures/AK47_Image_0.jpg",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.4,
+     "metallic": 0.88
+    }
+   ]
+  },
+  {
+   "name": "MachineGun",
+   "fbx": "Assets/Hallow/Art/Weapons/MachineGun/MachineGun.fbx",
+   "length": 1.25,
+   "muzzle": 1.0,
+   "bore": 0.11,
+   "bottom": -0.4084,
+   "top": 0.3575,
+   "materials": [
+    {
+     "name": "MachineGun_Box006__0",
+     "kind": "lit",
+     "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "albedo": "",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.4,
+     "metallic": 0.0
+    },
+    {
+     "name": "MachineGun_Material_42",
+     "kind": "lit",
+     "color": [
+      0.0863,
+      0.1098,
+      0.1686,
+      1.0
+     ],
+     "albedo": "",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.221,
+     "metallic": 1.0
+    },
+    {
+     "name": "MachineGun_Material_43",
+     "kind": "lit",
+     "color": [
+      0.2078,
+      0.2471,
+      0.3294,
+      1.0
+     ],
+     "albedo": "",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.185,
+     "metallic": 0.16
+    },
+    {
+     "name": "MachineGun_Material_44",
+     "kind": "lit",
+     "color": [
+      0.5329,
+      0.4817,
+      0.4817,
+      1.0
+     ],
+     "albedo": "",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.782,
+     "metallic": 1.0
+    },
+    {
+     "name": "MachineGun_Material_46",
+     "kind": "lit",
+     "color": [
+      0.051,
+      0.0627,
+      0.098,
+      1.0
+     ],
+     "albedo": "",
+     "normal": "",
+     "metallicMap": "",
+     "emission": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "smoothness": 0.044,
+     "metallic": 1.0
+    }
+   ]
+  }
+ ],
+ "turret": {
+  "name": "Turret",
+  "fbx": "Assets/Hallow/Art/Weapons/Turret/Turret.fbx",
+  "height": 1.55,
+  "swivel": [
+   0.0,
+   0.9015,
+   0.0
+  ],
+  "gun": [
+   -0.0,
+   0.9281,
+   0.0014
+  ],
+  "muzzle": [
+   -0.0,
+   1.2347,
+   1.1675
+  ],
+  "materials": [
+   {
+    "name": "Turret_arma",
+    "kind": "lit",
+    "color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "albedo": "Assets/Hallow/Art/Weapons/Turret/Textures/Turret_Image_0.png",
+    "normal": "Assets/Hallow/Art/Weapons/Turret/Textures/Turret_Image_2.png",
+    "metallicMap": "Assets/Hallow/Art/Weapons/Turret/Textures/Turret_arma_MetalSmooth.png",
+    "emission": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "smoothness": 1.0,
+    "metallic": 1.0
+   }
+  ]
+ }
+}

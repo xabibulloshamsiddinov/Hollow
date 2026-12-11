@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56924fa961045964da84d85e721ba25e, type: 3}
+  m_Name: Boss
+  m_EditorClassIdentifier: Hallow.Runtime::Hallow.Enemies.ZombieDefinition
+  kind: 3
+  displayName: Elvis (BOSS)
+  prefab: {fileID: 5440799482443973091, guid: e452318c029768e42afa94fb6a4df8ed, type: 3}
+  maxHp: 3000
+  moveSpeed: 1.9
+  attackDamage: 40
+  attackRange: 2.8
+  attackCooldown: 1.6
+  aggroRadius: 10
+  structureRadius: 7
+  reward: 300
+  ranged: 0
+  preferredRange: 18
+  projectileSpeed: 16
+  projectileSplash: 1.2
+  slamRadius: 4.5
+  slamDamage: 35
+  slamCooldown: 6
+  walkGroundSpeed: 0.90360004
+  attackClipSeconds: 1
+  attackHitTime: 0.45
+  specialClipSeconds: 1.6
+  specialEventTime: 0.55
+  deathClipSeconds: 1.6
+  modelScale: 1.2

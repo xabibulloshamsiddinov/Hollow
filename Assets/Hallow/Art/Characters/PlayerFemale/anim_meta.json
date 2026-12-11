@@ -1,0 +1,50 @@
+{
+  "clips": {
+    "Idle": {
+      "seconds": 2.5,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "RunForward": {
+      "seconds": 0.66,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 3.204
+    },
+    "RunBackward": {
+      "seconds": 0.75,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.945
+    },
+    "StrafeLeft": {
+      "seconds": 0.7,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.786
+    },
+    "StrafeRight": {
+      "seconds": 0.7,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 1.786
+    },
+    "Build": {
+      "seconds": 1.0,
+      "loop": true,
+      "events": {},
+      "groundSpeed": 0.0
+    },
+    "Death": {
+      "seconds": 1.6,
+      "loop": false,
+      "events": {},
+      "groundSpeed": 0.0
+    }
+  },
+  "character": "PlayerFemale",
+  "source": "player/ready_player_me_female_character.glb",
+  "height": 1.707,
+  "legLength": 0.897
+}
